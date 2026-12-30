@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Refi Agustian Muhammad — Mahasiswa D4 Jaringan Telekomunikasi Digital di Polinema, IoT & Mobile Developer, dan Tech Enthusiast. Portofolio proyek AIoT, TinyML, dan pengembangan aplikasi Android Kotlin." />
+  <meta name="keywords" content="Refi Agustian Muhammad, Polinema, Jaringan Telekomunikasi Digital, IoT, TinyML, Kotlin, ESP32, AIoT, Diskominfo Lamongan" />
+  <meta name="author" content="Refi Agustian Muhammad" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Refi Agustian Muhammad | Portfolio & CV" />
+  <meta property="og:description" content="Digital Telecommunication Engineering Student | IoT & Mobile Developer | AIoT Enthusiast" />
+  <meta property="og:image" content="profile.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070711' stroke='%237c3aed' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='22' fill='%2306d6a0'%3E%26lt;RA/%26gt;%3C/text%3E%3C/svg%3E" />
+  <title>Refi Agustian Muhammad | Portfolio &amp; CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>RF<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">Tentang</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Keahlian</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Proyek</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Pengalaman</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications" data-i18n="nav.certifications">Sertifikasi</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Kontak</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-container">
+      <div class="hero-content" id="heroContent">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span data-i18n="hero.badge">Terbuka untuk Peluang</span>
+        </div>
+
+        <h1 class="hero-name">
+          <span class="hero-name-line">Refi Agustian</span>
+          <span class="hero-name-line accent">Muhammad
+        </h1>
+
+        <p class="hero-tagline" id="heroTagline">
+          <span class="tagline-prefix" data-i18n="hero.taglinePrefix">Saya seorang </span>
+          <span class="tagline-typed" id="typedText"></span>
+          <span class="tagline-cursor">|</span>
+        </p>
+
+        <p class="hero-sub" data-i18n-html="hero.sub">
+          D4 Jaringan Telekomunikasi Digital @ <span class="highlight">Polinema</span> · 
+          Membangun sistem cerdas di titik temu <span class="highlight">IoT</span> &amp; <span class="highlight">AI</span>
+        </p>
+
+        <div class="hero-actions">
+          <a href="CV_Refi_Agustian_Muhammad_ID.pdf" download="CV_Refi_Agustian_Muhammad_ID.pdf" class="btn btn-primary" id="downloadBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="hero.downloadBtn">Unduh CV</span>
+          </a>
+          <a href="https://github.com/Refiagustn" target="_blank" rel="noopener" class="btn btn-outline" id="githubBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/refi-agustianm" target="_blank" rel="noopener" class="btn btn-outline" id="linkedinBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <div class="hero-scroll-hint">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+          <span data-i18n="hero.scrollHint">Gulir untuk menjelajahi</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-ring-outer">
+          <div class="profile-ring-inner">
+            <div class="profile-img-wrapper">
+              <img src="profile.png" alt="Refi Agustian Muhammad" class="profile-img" id="profileImg" />
+            </div>
+          </div>
+        </div>
+        <div class="hero-tech-badges">
+          <div class="tech-badge tb-1" data-label="ESP32">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div class="tech-badge tb-2" data-label="Kotlin">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h10.014L2 12.986V2zm0 20l10-10L22 22H2zM12.986 2H22l-9.014 9L22 20.014V2h-9.014z"/></svg>
+          </div>
+          <div class="tech-badge tb-3" data-label="TinyML">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <div class="tech-badge tb-4" data-label="Git">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="about.tag">Profil Singkat</span>
+        <h2 class="section-title" data-i18n-html="about.title">Tentang <span class="accent">Saya</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead" data-i18n-html="about.lead">
+            Saya adalah mahasiswa <strong>D4 Jaringan Telekomunikasi Digital</strong> di <strong>Politeknik Negeri Malang (Polinema)</strong> dengan passion yang kuat di bidang Artificial Intelligence of Things (AIoT).
+          </p>
+          <p class="about-body" data-i18n-html="about.body1">
+            Fokus utama saya terletak pada pengembangan solusi <strong>mobile development</strong> berbasis Kotlin &amp; Jetpack Compose, serta implementasi <strong>machine learning di edge devices</strong> menggunakan TinyML dan TensorFlow Lite. Saya percaya bahwa kecerdasan buatan tidak harus berjalan di cloud — ia bisa hidup di perangkat kecil di lapangan.
+          </p>
+          <p class="about-body" data-i18n-html="about.body2">
+            Saat ini saya sedang menjalankan program <strong>magang di Dinas Komunikasi dan Informatika (Diskominfo) Kabupaten Lamongan</strong>, memperdalam pemahaman saya tentang infrastruktur digital pemerintahan dan transformasi digital.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label" data-i18n="about.statProjects">Proyek</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label" data-i18n="about.statExperiences">Pengalaman</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label" data-i18n="about.statCertifications">Sertifikasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card-wrap reveal">
+          <div class="about-info-card glass-card">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <span class="info-label" data-i18n="about.info.institutionLabel">Institusi</span>
+                <span class="info-value">Politeknik Negeri Malang</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+              </div>
+              <div>
+                <span class="info-label" data-i18n="about.info.programLabel">Program Studi</span>
+                <span class="info-value" data-i18n="about.info.programValue">D4 Jaringan Telekomunikasi Digital</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="info-label" data-i18n="about.info.locationLabel">Lokasi</span>
+                <span class="info-value">Lamongan, Jawa Timur</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <span class="info-label" data-i18n="about.info.currentLabel">Aktivitas Saat Ini</span>
+                <span class="info-value" data-i18n="about.info.currentValue">Magang @ Diskominfo Lamongan</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="info-label" data-i18n="about.info.focusLabel">Fokus Bidang</span>
+                <span class="info-value">AIoT · Edge ML · Mobile Dev</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="skills.tag">Teknologi yang Dipakai</span>
+        <h2 class="section-title" data-i18n-html="skills.title">Tech <span class="accent">Stack</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon software-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="skills.cat.software">Perangkat Lunak &amp; Mobile</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2h10.014L2 12.986V2zm0 20l10-10L22 22H2zM12.986 2H22l-9.014 9L22 20.014V2h-9.014z"/></svg>
+              Kotlin
+            </div>
+            <div class="skill-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.1 16.2c-.5.5-.5 1.4 0 1.9.5.5 1.4.5 1.9 0s.5-1.4 0-1.9-1.4-.5-1.9 0zm4.5-4.5c-.5.5-.5 1.4 0 1.9.5.5 1.4.5 1.9 0s.5-1.4 0-1.9-1.4-.5-1.9 0zm-9 0c-.5.5-.5 1.4 0 1.9.5.5 1.4.5 1.9 0s.5-1.4 0-1.9-1.4-.5-1.9 0zM20.5 6l-8.5-4-8.5 4v12l8.5 4 8.5-4V6zm-8.5 14l-7-3.3V8.3l7 3.3 7-3.3v8.4l-7 3.3z"/></svg>
+              Jetpack Compose
+            </div>
+            <div class="skill-pill">Android Studio</div>
+            <div class="skill-pill">Android SDK</div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon hardware-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            </div>
+            <h3 data-i18n="skills.cat.hardware">Perangkat Keras &amp; IoT</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              ESP32
+            </div>
+            <div class="skill-pill">Arduino</div>
+            <div class="skill-pill">Sensor Integration</div>
+            <div class="skill-pill">Embedded C/C++</div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon ml-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3 data-i18n="skills.cat.ml">Machine Learning</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">TinyML</div>
+            <div class="skill-pill">TensorFlow Lite</div>
+            <div class="skill-pill">Google Colab</div>
+            <div class="skill-pill">Edge AI</div>
+            <div class="skill-pill">Python</div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon tools-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 data-i18n="skills.cat.tools">Tools &amp; DevOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+              Git
+            </div>
+            <div class="skill-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </div>
+            <div class="skill-pill">VS Code</div>
+            <div class="skill-pill">Serial Monitor</div>
+            <div class="skill-pill">Wireshark</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="projects.tag">Karya Pilihan</span>
+        <h2 class="section-title" data-i18n-html="projects.title">Portofolio <span class="accent">Proyek</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: AIoT Water Quality -->
+        <div class="project-card reveal" id="proj-aiot">
+          <div class="project-card-top">
+            <div class="project-accent-bar aiot-bar"></div>
+            <div class="project-number">01</div>
+            <div class="project-icon aiot-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 14.5c-2.49 0-4.5-2.01-4.5-4.5S9.51 7.5 12 7.5s4.5 2.01 4.5 4.5-2.01 4.5-4.5 4.5z"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj.aiot.title">Klasifikasi Kualitas Air Berbasis AIoT</h3>
+            <p class="project-desc" data-i18n-html="proj.aiot.desc">
+              Sistem klasifikasi kualitas air kolam ikan air tawar berbasis <strong>TinyML</strong> yang diimplementasikan langsung pada mikrokontroler <strong>ESP32</strong>. Model machine learning berjalan sepenuhnya di edge tanpa memerlukan koneksi cloud, memungkinkan deteksi real-time dengan konsumsi daya minimal.
+            </p>
+            <div class="project-metric" data-i18n="proj.aiot.metric">Inferensi Edge · ESP32 Offline</div>
+            <div class="project-tags">
+              <span class="tag tag-blue">TinyML</span>
+              <span class="tag tag-green">ESP32</span>
+              <span class="tag tag-purple">TensorFlow Lite</span>
+              <span class="tag tag-orange">Edge AI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Refiagustn?tab=repositories" target="_blank" rel="noopener" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span data-i18n="proj.viewCode">Lihat Kode</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Smartphone Price Prediction -->
+        <div class="project-card reveal" id="proj-phone">
+          <div class="project-card-top">
+            <div class="project-accent-bar phone-bar"></div>
+            <div class="project-number">02</div>
+            <div class="project-icon phone-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj.phone.title">Prediksi Harga Smartphone Bekas</h3>
+            <p class="project-desc" data-i18n-html="proj.phone.desc">
+              Aplikasi mobile Android yang mengintegrasikan model <strong>machine learning</strong> untuk memprediksi harga pasar smartphone bekas secara akurat. Dibangun menggunakan <strong>Kotlin</strong> dan <strong>Jetpack Compose</strong> dengan antarmuka yang intuitif, membantu pengguna dalam keputusan jual-beli.
+            </p>
+            <div class="project-metric" data-i18n="proj.phone.metric">ML On-Device · Jetpack Compose</div>
+            <div class="project-tags">
+              <span class="tag tag-purple">Kotlin</span>
+              <span class="tag tag-blue">Jetpack Compose</span>
+              <span class="tag tag-green">ML Integration</span>
+              <span class="tag tag-orange">Android</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Refiagustn?tab=repositories" target="_blank" rel="noopener" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span data-i18n="proj.viewCode">Lihat Kode</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: SI-KUM / SILADIKUM -->
+        <div class="project-card reveal" id="proj-sikum">
+          <div class="project-card-top">
+            <div class="project-accent-bar sikum-bar"></div>
+            <div class="project-number">03</div>
+            <div class="project-icon sikum-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj.sikum.title">SI-KUM / SILADIKUM — Sistem Produk Hukum</h3>
+            <p class="project-desc" data-i18n-html="proj.sikum.desc">
+              Aplikasi web layanan pengajuan dan disposisi produk hukum berbasis <strong>Laravel 13</strong> untuk <strong>Bagian Hukum Setda Kabupaten Lamongan</strong>. Dilengkapi pelacakan 7 tahap SOP &amp; SLA otomatis, asisten analisis draf berbasis <strong>Google Gemini AI</strong>, serta verifikasi keaslian SK publik menggunakan hash <strong>SHA-256</strong>.
+            </p>
+            <div class="project-metric" data-i18n="proj.sikum.metric">7 Tahap SOP · Gemini AI · Verifikasi SHA-256</div>
+            <div class="project-tags">
+              <span class="tag tag-red">Laravel</span>
+              <span class="tag tag-purple">Gemini AI</span>
+              <span class="tag tag-blue">Tailwind CSS</span>
+              <span class="tag tag-green">MySQL</span>
+              <span class="tag tag-orange">SHA-256</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Refiagustn/hukum" target="_blank" rel="noopener" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                <span data-i18n="proj.viewCode">Lihat Kode</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="exp.tag">Perjalanan Saya</span>
+        <h2 class="section-title" data-i18n-html="exp.title">Pengalaman &amp; <span class="accent">Wirausaha</span></h2>
+      </div>
+
+      <div class="experience-grid">
+
+        <!-- Internship: Diskominfo Lamongan -->
+        <div class="exp-card reveal glass-card" id="exp-diskominfo">
+          <div class="exp-header">
+            <div class="exp-logo diskominfo-logo">🏛️</div>
+            <div class="exp-meta">
+              <h3>Diskominfo Kabupaten Lamongan</h3>
+              <span class="exp-role" data-i18n="exp.diskominfo.role">Magang IT &amp; Infrastruktur Digital</span>
+              <div class="exp-badges">
+                <span class="exp-type internship" data-i18n="exp.type.internship">Magang</span>
+                <span class="exp-period" data-i18n="exp.diskominfo.period">2026 – Sekarang</span>
+              </div>
+            </div>
+          </div>
+          <p class="exp-desc" data-i18n-html="exp.diskominfo.desc">
+            Menjalankan program magang di Dinas Komunikasi dan Informatika Kabupaten Lamongan. Berkontribusi dalam mendukung pengelolaan <strong>infrastruktur digital pemerintahan</strong>, pemeliharaan jaringan telekomunikasi, serta inisiatif <strong>transformasi digital</strong> layanan publik.
+          </p>
+          <div class="exp-highlights">
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.diskominfo.h1">Dukungan Infrastruktur Digital Pemerintahan</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.diskominfo.h2">Pemeliharaan Jaringan Telekomunikasi</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.diskominfo.h3">Dukungan Transformasi Digital Layanan Publik</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entrepreneurship: Sambal Ndeso -->
+        <div class="exp-card reveal glass-card" id="exp-sambal">
+          <div class="exp-header">
+            <div class="exp-logo sambal-logo">🌶️</div>
+            <div class="exp-meta">
+              <h3>Sambal Ndeso</h3>
+              <span class="exp-role" data-i18n="exp.sambal.role">Co-Founder &amp; Manajer Operasional</span>
+              <div class="exp-badges">
+                <span class="exp-type entrepreneur" data-i18n="exp.type.entrepreneur">Wirausaha</span>
+                <span class="exp-period" data-i18n="exp.sambal.period">2024 – Sekarang</span>
+              </div>
+            </div>
+          </div>
+          <p class="exp-desc" data-i18n-html="exp.sambal.desc">
+            Membangun dan mengelola bisnis sambal rumahan dari nol. Bertanggung jawab atas seluruh rantai produksi mulai dari <strong>pemilihan bahan baku</strong> berkualitas, proses pengolahan, <strong>packaging</strong> yang menarik, hingga strategi distribusi dan penjualan ke pasar. Mengembangkan brand awareness lokal dan memperluas jaringan pelanggan secara organik.
+          </p>
+          <div class="exp-highlights">
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.sambal.h1">Manajemen Rantai Pasok</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.sambal.h2">Pengembangan Produk &amp; Branding</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.sambal.h3">Strategi Penjualan &amp; Ekspansi Pasar</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Entrepreneurship: BOM-THING -->
+        <div class="exp-card reveal glass-card" id="exp-bomthing">
+          <div class="exp-header">
+            <div class="exp-logo bomthing-logo">🍩</div>
+            <div class="exp-meta">
+              <h3>BOM-THING</h3>
+              <span class="exp-role" data-i18n="exp.bomthing.role">Co-Founder &amp; Strategis Bisnis</span>
+              <div class="exp-badges">
+                <span class="exp-type entrepreneur" data-i18n="exp.type.entrepreneur">Wirausaha</span>
+                <span class="exp-period" data-i18n="exp.bomthing.period">2024 – Sekarang</span>
+              </div>
+            </div>
+          </div>
+          <p class="exp-desc" data-i18n-html="exp.bomthing.desc">
+            Berkolaborasi dalam tim untuk membangun brand <strong>donat premium</strong> dari awal. Terlibat dalam pengambilan keputusan strategis terkait pengembangan produk, identitas merek, serta koordinasi operasional tim. Membuktikan kemampuan manajemen kolaboratif dalam membangun bisnis kuliner yang kompetitif.
+          </p>
+          <div class="exp-highlights">
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.bomthing.h1">Kolaborasi &amp; Kepemimpinan Tim</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.bomthing.h2">Pengembangan Identitas Merek</span>
+            </div>
+            <div class="exp-highlight-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="exp.bomthing.h3">Strategi &amp; Perencanaan Bisnis</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section class="section certifications-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="cert.tag">Kredensial</span>
+        <h2 class="section-title" data-i18n-html="cert.title">Sertifi<span class="accent">kasi</span></h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal glass-card" id="cert-ic3">
+          <div class="cert-badge-wrap">
+            <div class="cert-badge">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-name">IC3 Digital Literacy Certification</h3>
+            <p class="cert-issuer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              <span data-i18n="cert.ic3.issuer">Certiport / IC3 · Sertifikasi Internasional</span>
+            </p>
+            <p class="cert-period" data-i18n="cert.ic3.period">2025 · Terverifikasi</p>
+            <p class="cert-desc" data-i18n="cert.ic3.desc">
+              Sertifikasi literasi digital internasional yang diakui secara global, mencakup kompetensi computing fundamentals, key applications, dan living online. Membuktikan kecakapan digital yang terstandarisasi secara internasional.
+            </p>
+            <div class="cert-tags">
+              <span class="tag tag-blue">International</span>
+              <span class="tag tag-green">Digital Literacy</span>
+              <span class="tag tag-purple">Certiport</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card reveal glass-card" id="cert-wireshark">
+          <div class="cert-badge-wrap">
+            <div class="cert-badge wireshark-badge">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-name">Getting Started with Wireshark: The Ultimate Hands-On Course</h3>
+            <p class="cert-issuer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              <span data-i18n="cert.wireshark.issuer">Udemy · David Bombal &amp; Chris Greer</span>
+            </p>
+            <p class="cert-period" data-i18n="cert.wireshark.period">12 Nov 2024 · 7 Jam · ID: UC-2b5d8369-718c-4a86-b88b-7bc567d66ff3</p>
+            <p class="cert-desc" data-i18n="cert.wireshark.desc">
+              Kursus praktik langsung analisis paket jaringan menggunakan Wireshark, mencakup inspeksi lalu lintas TCP/IP, troubleshooting jaringan, serta analisis performa protokol komunikasi.
+            </p>
+            <div class="cert-tags">
+              <span class="tag tag-blue">Wireshark</span>
+              <span class="tag tag-green">Network Analysis</span>
+              <span class="tag tag-purple">TCP/IP</span>
+              <span class="tag tag-orange">Udemy</span>
+            </div>
+            <div class="cert-links">
+              <a href="https://ude.my/UC-2b5d8369-718c-4a86-b88b-7bc567d66ff3" target="_blank" rel="noopener" class="cert-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span data-i18n="cert.verify">Lihat Sertifikat</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card reveal glass-card" id="cert-mun">
+          <div class="cert-badge-wrap">
+            <div class="cert-badge mun-badge">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+          </div>
+          <div class="cert-content">
+            <h3 class="cert-name">Webinar MUN: Winning Committee — Strategies for Success in MUN</h3>
+            <p class="cert-issuer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              <span data-i18n="cert.mun.issuer">Economics Faculty English Club (EFEC) · FEB Universitas Riau</span>
+            </p>
+            <p class="cert-period" data-i18n="cert.mun.period">Sep 2024 · Peserta · No: 034/SRTF/F2/COE-WEBINARMUN/EFECFEB-UNRI/KE/IX/2024</p>
+            <p class="cert-desc" data-i18n="cert.mun.desc">
+              Berpartisipasi dalam webinar Model United Nations (MUN) bertema &quot;Winning Committee: Strategies for Success in MUN&quot; yang diselenggarakan oleh Economics Faculty English Club (EFEC) Fakultas Ekonomi dan Bisnis Universitas Riau, melatih komunikasi bahasa Inggris, negosiasi, dan strategi diplomasi forum internasional.
+            </p>
+            <div class="cert-tags">
+              <span class="tag tag-blue">Model UN</span>
+              <span class="tag tag-green">Public Speaking</span>
+              <span class="tag tag-purple">English</span>
+              <span class="tag tag-orange">EFEC UNRI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contact.tag">Hubungi Saya</span>
+        <h2 class="section-title" data-i18n-html="contact.title">Mari <span class="accent">Terhubung</span></h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">Ada proyek menarik? Mari berkolaborasi — saya selalu terbuka untuk kesempatan baru.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="contact-info-label" data-i18n="contact.emailLabel">Email</span>
+              <a href="mailto:refiagustian767@gmail.com" class="contact-info-value">refiagustian767@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-info-label" data-i18n="contact.locationLabel">Lokasi</span>
+              <span class="contact-info-value">Lamongan, Jawa Timur, Indonesia</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/Refiagustn" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/refi-agustianm" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName" data-i18n="contact.form.firstName">Nama Depan</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Budi" data-i18n-placeholder="contact.form.firstNamePh" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName" data-i18n="contact.form.lastName">Nama Belakang</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Santoso" data-i18n-placeholder="contact.form.lastNamePh" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.form.email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="budi@example.com" data-i18n-placeholder="contact.form.emailPh" required />
+            </div>
+            <div class="form-group">
+              <label for="subject" data-i18n="contact.form.subject">Subjek</label>
+              <input type="text" id="subject" name="subject" placeholder="Kolaborasi Proyek" data-i18n-placeholder="contact.form.subjectPh" />
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="contact.form.message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Ceritakan tentang proyek atau kebutuhan Anda..." data-i18n-placeholder="contact.form.messagePh" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span data-i18n="contact.form.submit">Kirim Pesan</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>RA<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p data-i18n-html="footer.tagline">Mahasiswa Jaringan Telekomunikasi Digital<br/>IoT &amp; Mobile Developer · Lamongan, Jawa Timur</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#about" data-i18n="nav.about">Tentang</a>
+        <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+        <a href="#projects" data-i18n="nav.projects">Proyek</a>
+        <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#certifications" data-i18n="nav.certifications">Sertifikasi</a>
+        <a href="#contact" data-i18n="nav.contact">Kontak</a>
+      </nav>
+      <p class="footer-copy" data-i18n-html="footer.copy">
+        © 2026 Refi Agustian Muhammad. Dibuat dengan ❤️ &amp; kode.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
